@@ -1993,6 +1993,17 @@ const booksData = [
         genre: ["Biography", "Nonfiction", "Science", "History", "Technology"]
     },
     {
+        isbn: 9781982133160,
+        title: "The 12-Hour Walk: Invest One Day, Conquer Your Mind, and Unlock Your Best Life",
+        overview: "Millions of people dream of living a more fulfilling life, yet many settle for a life of comfortable complacency, allowing excuses and negative thoughts to invade their minds. I don’t have enough time…I don’t have enough money…I’m afraid to fail...I don’t have what it takes—we allow these limiting beliefs to control us. <p> Now comes The 12-Hour Walk, which provides the inspiration—and catalyst—for getting unstuck and realizing your full potential. Featuring life lessons from explorer, endurance athlete, and entrepreneur Colin O’Brady—whose adventures in such extreme places as Antarctica and the perilous Drake Passage and on the peaks of Mount Everest and K2 have seen him establish ten world records—this book’s vivid narrative and powerful insight will show how you can embark on your own life-changing journey. <p> With Colin as your guide, The 12-Hour Walk asks you to invest one day in yourself. The goal? Conquering your mind and becoming your best self. By walking alone, unplugging, listening to the voice within, and rewriting the limiting beliefs etched into your psyche, you can break free of the patterns holding you back and learn how to cultivate a “Possible Mindset”—an empowered way of thinking that unlocks a life of limitless possibilities. The reward: being the hero of your own destiny.",
+        pages: "238",
+        author: "Colin O'Brady",
+        release_date: "August 2, 2022",
+        wikipedia: "Colin_O'Brady",
+        poster: "img/the_12_hour_walk.jpg",
+        genre: ["Nonfiction", "Self Help", "Personal Development", "Psychology", "Health", "Business"]
+    },
+    {
         isbn: 9780061774607,
         title: "The 50th Law",
         overview: "In The 50th Law, hip hop and pop culture icon 50 Cent (aka Curtis Jackson) joins forces with Robert Greene, bestselling author of The 48 Laws of Power, to write a bible for success in life and work based on a single principle: fear nothing. <p> With intimate stories from 50 Cent's life on the streets and in the boardroom as he rose to fame after the release of his album Get Rich or Die Tryin, as well as examples of others who have overcome adversity through understanding and practicing The 50th Law, this deeply inspirational book is perfect for entrepreneurs as well as anyone interested in the extraordinary life of Curtis Jackson.",
